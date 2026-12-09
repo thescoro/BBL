@@ -1,5 +1,29 @@
 [
   {
+    "strain": "Frosted Pave",
+    "producer": "4TP",
+    "user": "martypac",
+    "rating": 2.5,
+    "taste": 1.5,
+    "smell": 1.5,
+    "effect": 4,
+    "looks": 2,
+    "date": "6 Dec 2026",
+    "text": "Very mute snell.and no much taste and would not purchase this again"
+  },
+  {
+    "strain": "Kallie CW-CER T70:G6 Chill Will Medical Cannabis Extract (60mg) (700mg)",
+    "producer": "Kallie",
+    "user": "Acidheadarnie",
+    "rating": 9,
+    "taste": 9,
+    "smell": 9,
+    "effect": 9.5,
+    "looks": 9,
+    "date": "1 Dec 2026",
+    "text": "Great Live Rosin for Pain"
+  },
+  {
     "strain": "25th Hour",
     "producer": "Iridescent Med",
     "user": "fire",
@@ -12,7 +36,7 @@
     "text": "It's ok but the bud is a bit humid \nIts not fully dry"
   },
   {
-    "strain": "Jet Fuel Gelato",
+    "strain": "Jet Fuel Gelato Medical Cannabis Flower (24% THC)",
     "producer": "4C Labs",
     "user": "LilP420",
     "rating": 9,
@@ -36,7 +60,7 @@
     "text": "Really nice euphoria and heavy,  great for helping sleep"
   },
   {
-    "strain": "Wappa",
+    "strain": "Wappa (29% THC)",
     "producer": "Redecan",
     "user": "Gizmo",
     "rating": 7.5,
@@ -60,7 +84,7 @@
     "text": "Strain is quite potent repeatedly knocked me out great for sleep"
   },
   {
-    "strain": "Pink Gasoline (22% THC)",
+    "strain": "Pink Gasoline Medical Cannabis Flower (22% THC)",
     "producer": "Big Narstie Medical",
     "user": "donzithadon",
     "rating": 7,
@@ -106,6 +130,18 @@
     "looks": 2,
     "date": "6 Aug 2026",
     "text": "Dead!"
+  },
+  {
+    "strain": "Apples & Bananas Medical Cannabis Flower (28% THC)",
+    "producer": "Cookies",
+    "user": "Nickprops",
+    "rating": 7,
+    "taste": 7,
+    "smell": 7,
+    "effect": 7,
+    "looks": 10,
+    "date": "6 Aug 2026",
+    "text": "Smooth, fruity good effects."
   },
   {
     "strain": "Cold Creek Kush",
@@ -156,19 +192,7 @@
     "text": "Ok flavour but not great. Effect were also ok. Not worth the money"
   },
   {
-    "strain": "Apples & Bananas Medical Cannabis Flower (26% THC)",
-    "producer": "Cookies",
-    "user": "Nickprops",
-    "rating": 7,
-    "taste": 7,
-    "smell": 7,
-    "effect": 7,
-    "looks": 10,
-    "date": "6 Aug 2026",
-    "text": "Smooth, fruity good effects."
-  },
-  {
-    "strain": "Durban Kush",
+    "strain": "Durban Kush Medical Cannabis Flower (26% THC)",
     "producer": "4C Labs",
     "user": "Nickprops",
     "rating": 6,
@@ -216,7 +240,7 @@
     "text": "This is a truely beautiful flower! Great bag appeal the buds are well formed, frosty and dense, but also have a nice spongey bounce to them. \n\nSmell wise, I'm definitely getting those z terps coming through along with a nice bit of sweetness.\n\nIt 'vapes' beautifully. Lovely taste, very smooth, very clean.\n\nFor me this is a great daytime flower, and one that might possibly become a regular repeat."
   },
   {
-    "strain": "Sky Berry Kush Medical Cannabis Flower (25% THC)",
+    "strain": "Sky Berry Kush Medical Cannabis Flower (21% THC)",
     "producer": "Upstate",
     "user": "Serious Squirrel",
     "rating": 3,
@@ -228,7 +252,7 @@
     "text": "This stuff look terrible smells amd tastes , it's certainly not something i would expect from supposedly medical grade cannabis. It smells like hay, it looks like hay, it tastes like hay. But if you can get past all of that, the effects are okay."
   },
   {
-    "strain": "White Runtz Medical Cannabis Flower (28% THC)",
+    "strain": "White Runtz Medical Cannabis Flower (27% THC)",
     "producer": "Craft Botanics",
     "user": "big dave1",
     "rating": 7.5,
@@ -300,7 +324,7 @@
     "text": "Little smell or taste , improved slightly once left  decanted in to glass jar , looks ok ( very small buds as stated as smalls) good pain relief for me not too heavy."
   },
   {
-    "strain": "Pave S1 Medical Cannabis Flower (28% THC)",
+    "strain": "Pave S1 Medical Cannabis Flower (29% THC)",
     "producer": "Green Karat",
     "user": "big dave1",
     "rating": 8.5,
@@ -312,7 +336,7 @@
     "text": "Beautiful 💚"
   },
   {
-    "strain": "Citroli",
+    "strain": "Citroli Medical Cannabis Flower (25% THC)",
     "producer": "4C Labs",
     "user": "ricky_kell@msn.com",
     "rating": 7,
@@ -336,7 +360,7 @@
     "text": "Very nice strain."
   },
   {
-    "strain": "Pave S1 Medical Cannabis Flower (28% THC)",
+    "strain": "Pave S1 Medical Cannabis Flower (29% THC)",
     "producer": "Green Karat",
     "user": "Greenie",
     "rating": 9,
@@ -348,7 +372,7 @@
     "text": "Excellent flower!\nTaste, smell, effects, all on point."
   },
   {
-    "strain": "Pave S1 Medical Cannabis Flower (28% THC)",
+    "strain": "Pave S1 Medical Cannabis Flower (29% THC)",
     "producer": "Green Karat",
     "user": "bud marley",
     "rating": 9,
@@ -384,7 +408,7 @@
     "text": "This strain worked great for my pain, it had a great smell quite orangey id say, looks were spot on taste exactly as expected from the smell. Overall a great strain and will definitely be a repeat for me 👌"
   },
   {
-    "strain": "Gelato Dream",
+    "strain": "Gelato Dream Medical Cannabis Flower (26% THC)",
     "producer": "Greyscales",
     "user": "Greenie",
     "rating": 7,
@@ -420,6 +444,18 @@
     "text": "Mine states it’s the non irradiated flower. Straight away when opening the pack, I got hit by a wave of fruity tropical smells, all contributing perfectly from the strain genetics. It came slightly dry but looks vibrant, green and sparkling from the trichomes. The taste is again a perfect cross between all genetics of the strain, making an overall bold, well rounded flavour. Only downside is that THC percent could be considered low for certain conditions."
   },
   {
+    "strain": "Wappa (29% THC)",
+    "producer": "Redecan",
+    "user": "Sambayeehaa",
+    "rating": 7,
+    "taste": 7,
+    "smell": 7,
+    "effect": 7,
+    "looks": 7,
+    "date": "5 Sept 2026",
+    "text": "It’s my cheap staple \nAlways stock\nVery smooth I find"
+  },
+  {
     "strain": "Blueberry Fuego",
     "producer": "Next Friday",
     "user": "Sambayeehaa",
@@ -432,7 +468,7 @@
     "text": "Banging for 24%. Kept it back and use sparingly with my other strains."
   },
   {
-    "strain": "Purple Punch (1g)",
+    "strain": "High-Risk Network (800mg) (20mg) (1g)",
     "producer": "Sundaze",
     "user": "Andymg350",
     "rating": 8.5,
@@ -480,19 +516,7 @@
     "text": "It was ok. Superboof and Georgia is more flavour. Middle road. For 32%"
   },
   {
-    "strain": "Wappa",
-    "producer": "Redecan",
-    "user": "Sambayeehaa",
-    "rating": 7,
-    "taste": 7,
-    "smell": 7,
-    "effect": 7,
-    "looks": 7,
-    "date": "5 Sept 2026",
-    "text": "It’s my cheap staple \nAlways stock\nVery smooth I find"
-  },
-  {
-    "strain": "Blunicorn (1ml) (850mg)",
+    "strain": "Blunicorn (1ml) (850mg) (50mg)",
     "producer": "Clearleaf",
     "user": "Andymg350",
     "rating": 7,
